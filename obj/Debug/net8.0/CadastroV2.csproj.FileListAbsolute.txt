@@ -1,0 +1,14 @@
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\obj\Debug\net8.0\CadastroV2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\obj\Debug\net8.0\CadastroV2.AssemblyInfoInputs.cache
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\obj\Debug\net8.0\CadastroV2.AssemblyInfo.cs
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\obj\Debug\net8.0\CadastroV2.csproj.CoreCompileInputs.cache
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\bin\Debug\net8.0\CadastroV2.exe
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\bin\Debug\net8.0\CadastroV2.deps.json
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\bin\Debug\net8.0\CadastroV2.runtimeconfig.json
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\bin\Debug\net8.0\CadastroV2.dll
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\bin\Debug\net8.0\CadastroV2.pdb
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\obj\Debug\net8.0\CadastroV2.dll
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\obj\Debug\net8.0\refint\CadastroV2.dll
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\obj\Debug\net8.0\CadastroV2.pdb
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\obj\Debug\net8.0\CadastroV2.genruntimeconfig.cache
+C:\Users\Betania\Documents\Novo Desafio\CadastroV2\obj\Debug\net8.0\ref\CadastroV2.dll
